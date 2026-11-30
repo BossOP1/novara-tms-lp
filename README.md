@@ -1,6 +1,6 @@
-# Novara Healthcare: Sugar Land TMS landing page
+# Novara Healthcare: Maryland TMS landing page
 
-Google Ads landing page for TMS therapy at Novara Healthcare, Sugar Land, TX.
+Google Ads landing page for TMS therapy at Novara Healthcare, Gambrills, MD (2401 Brandermill Blvd).
 
 - `lp/tms/index.php`: landing page
 - `lp/tms/thank-you.php`: thank-you page (fires the `lp_lead` conversion event)
@@ -14,7 +14,8 @@ Google Ads landing page for TMS therapy at Novara Healthcare, Sugar Land, TX.
     php -S 127.0.0.1:8090 -t dist-lp     # preview at http://127.0.0.1:8090/
 
 Netlify runs `php build-lp.php` and publishes `dist-lp/` (see `netlify.toml`).
-The enquiry form uses Netlify Forms (form name `tms-lp`).
+The enquiry form is a LeadConnector (GoHighLevel) embed; submissions and notifications
+are managed in LeadConnector.
 
 ## Tracking
 
